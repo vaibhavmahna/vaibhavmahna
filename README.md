@@ -2,7 +2,7 @@
 
 # 🏛️ Vaibhav Mahna
 ### **DevSecOps & Cloud Reliability Engineer | Systems Automation, Security & Kubernetes Architect**
-📍 *Woodstock, Ontario, Canada 🇨🇦*
+📍 *Toronto, Ontario, Canada 🇨🇦*
 
 <br />
 
