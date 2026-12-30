@@ -7,7 +7,7 @@
 <br />
 
 [![Email](https://img.shields.io/badge/Email-vaibhavmahna56%40gmail.com-0078D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaibhavmahna56@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vaibhav-m-8abb96100)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vaibhav-mahna)
 [![GitHub](https://img.shields.io/badge/GitHub-vaibhavmahna-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vaibhavmahna)
 
 </div>
