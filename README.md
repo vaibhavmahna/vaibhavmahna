@@ -4,7 +4,7 @@
 
 I build secure Azure and Kubernetes platforms, identity automation and governed AI in regulated environments.
 
-[LinkedIn](https://linkedin.com/in/vaibhav-m-8abb96100) · [Website](https://vaibhavmahna.com) · [Email](mailto:vaibhavmahna56@gmail.com)
+[LinkedIn](https://linkedin.com/in/vaibhav-mahna) · [Website](https://vaibhavmahna.com) · [Email](mailto:vaibhavmahna56@gmail.com)
 
 ## Impact
 
